@@ -52,7 +52,7 @@ export function simulate(plan: DraftPlan, state: SeriesState, hits: Hit[]): Outc
     const usable = (c: string) => !taken.has(c) && !locked.has(c);
     const choice = plan.options[role].find(usable);
     if (!choice) {
-      // Judge the whole plan against what the opponent took, ignoring our own pick order:
+      // Check the whole plan against what the opponent took, ignoring our own pick order:
       // if no lineup exists even then, the pool is broken; otherwise the sheet is.
       const opponentTook = new Set([...hits.map((h) => h.champion), ...(plan.bans ?? [])]);
       const pool: Partial<Record<Role, string[]>> = {};
