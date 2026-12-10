@@ -7,7 +7,7 @@
   "scripts": {
     "test": "bun test",
     "drill": "bun src/cli.ts",
-    "build": "bun build web/app.ts --outdir dist --minify && cp web/index.html web/style.css dist/"
+    "build": "bun build web/app.ts --outdir dist --minify && cp web/index.html web/style.css web/logo.svg dist/"
   },
   "devDependencies": {
     "@types/bun": "latest",

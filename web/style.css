@@ -16,7 +16,8 @@ body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.45; 
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
 .top { border-bottom: 1px solid var(--line); padding: 28px 0 20px; background: linear-gradient(180deg, #1a1408 0%, var(--bg) 100%); }
 h1 { margin: 0; font-size: 28px; letter-spacing: -0.01em; }
-h1::before { content: "▲ "; color: var(--accent); }
+h1 { display: flex; align-items: center; gap: 12px; }
+.logo { width: 40px; height: 40px; }
 .tag { margin: 6px 0 0; color: var(--muted); }
 h2 { font-size: 18px; }
 .muted { color: var(--muted); }
