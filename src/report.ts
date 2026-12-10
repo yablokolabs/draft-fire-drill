@@ -40,6 +40,8 @@ export interface ThreatRow {
 
 export interface FixRow {
   text: string;
+  /** The plan with the change applied. */
+  plan: DraftPlan;
   cost: number;
   threatsLeft: number;
   hiddenLeft: number;
@@ -116,6 +118,7 @@ export function buildReport({ state, plans, roles, evidence, maxHits = 2 }: Repo
         hiddenCount: r.threats.filter((t) => t.hidden).length,
         fixes: fixes.map((f) => ({
           text: describe(f.change),
+          plan: f.plan,
           cost: f.cost,
           threatsLeft: f.remaining,
           hiddenLeft: f.remainingHidden,

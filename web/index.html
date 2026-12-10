@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Draft Fire Drill</title>
+  <meta name="description" content="Stress-test Fearless draft plans: find the two opponent moves that leave no legal lineup, and the smallest change that fixes it." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Draft Fire Drill</h1>
+      <p class="tag">Find the two moves that break your Game 3 draft before the opponent does.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="series" class="series"></section>
+
+    <div class="actions">
+      <button id="run" class="primary">Drill both plans</button>
+      <button id="reset" class="ghost">Reset to example</button>
+      <span id="status" class="status" aria-live="polite"></span>
+    </div>
+
+    <section id="plans" class="plans"></section>
+
+    <section class="how">
+      <h2>How it works</h2>
+      <ol>
+        <li>Champions picked in earlier games are removed for both teams (hard Fearless).</li>
+        <li>Every opponent sequence of one or two bans or picks on your plan's champions is played through your sheet, in tournament draft order.</li>
+        <li>After each sequence, a five-role matching checks whether a legal lineup is left. A <b>pool</b> break means no lineup exists. A <b>sheet</b> break means a lineup exists, but your pick order walks past it.</li>
+        <li>A break is <b>hidden</b> when two or more roles share the same fallback, or the sheet order is at fault. A role that simply runs out is visible on any sheet, so it is listed as obvious.</li>
+        <li>Single changes (swap two pick slots, promote an option, add a fallback) are re-drilled, and the one that leaves the fewest hidden breaks is offered as the fix.</li>
+      </ol>
+      <p>Evidence beside each threat is the opponent's own pick and ban record. A threat with a champion they have never touched is marked <i>unsupported worst case</i>. The tool does not pick champions or predict winners.</p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Example teams and plans on this page are made up. Draft Fire Drill is open source under the MIT license.</p>
+    <p>Draft Fire Drill isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

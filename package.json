@@ -6,7 +6,8 @@
   "license": "MIT",
   "scripts": {
     "test": "bun test",
-    "drill": "bun src/cli.ts"
+    "drill": "bun src/cli.ts",
+    "build": "bun build web/app.ts --outdir dist --minify && cp web/index.html web/style.css dist/"
   },
   "devDependencies": {
     "@types/bun": "latest",
