@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Plan A: Jayce flex",
+    "options": {
+      "top": ["Rumble", "Jayce"],
+      "jungle": ["Viego", "Maokai"],
+      "mid": ["Taliyah", "Jayce"],
+      "bot": ["Jhin", "Kalista"],
+      "support": ["Braum", "Renata Glasc"]
+    },
+    "pickOrder": ["jungle", "bot", "support", "mid", "top"],
+    "bans": ["Yone", "Akali", "Galio", "Corki", "Ashe"]
+  },
+  {
+    "name": "Plan B: safe front line",
+    "options": {
+      "top": ["Sion", "Ornn", "Gragas"],
+      "jungle": ["Gragas", "Viego"],
+      "mid": ["Aurora", "Galio"],
+      "bot": ["Jhin", "Kalista", "Ashe"],
+      "support": ["Braum", "Maokai", "Renata Glasc"]
+    },
+    "pickOrder": ["bot", "jungle", "support", "top", "mid"],
+    "bans": ["Yone", "Akali", "Taliyah", "Corki", "Leona"]
+  }
+]

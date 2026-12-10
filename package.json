@@ -1,0 +1,15 @@
+{
+  "name": "draft-fire-drill",
+  "version": "0.1.0",
+  "description": "Stress-test League of Legends Fearless draft plans: find the opponent moves that leave no legal lineup, and the smallest change that fixes it.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "bun test",
+    "drill": "bun src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
+}

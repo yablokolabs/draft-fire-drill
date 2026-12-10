@@ -1,0 +1,19 @@
+{
+  "label": "Harbor Lights vs Iron Wolves, best of 5 (illustrative)",
+  "fearless": true,
+  "game": 3,
+  "us": { "team": "Harbor Lights", "side": "blue" },
+  "opponent": { "team": "Iron Wolves" },
+  "previousGames": [
+    {
+      "number": 1,
+      "blue": { "team": "Harbor Lights", "picks": ["K'Sante", "Sejuani", "Azir", "Kai'Sa", "Rell"], "bans": ["Yone", "Vi", "Corki"] },
+      "red": { "team": "Iron Wolves", "picks": ["Gnar", "Xin Zhao", "Orianna", "Varus", "Rakan"], "bans": ["Ashe", "Jhin", "Galio"] }
+    },
+    {
+      "number": 2,
+      "blue": { "team": "Iron Wolves", "picks": ["Renekton", "Nocturne", "Ahri", "Xayah", "Nautilus"], "bans": ["Ambessa", "Taliyah", "Kalista"] },
+      "red": { "team": "Harbor Lights", "picks": ["Aatrox", "Lee Sin", "Syndra", "Ezreal", "Alistar"], "bans": ["Wukong", "Rumble", "Leona"] }
+    }
+  ]
+}

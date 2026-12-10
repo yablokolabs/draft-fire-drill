@@ -1,0 +1,11 @@
+node_modules/
+dist/
+# Match data stays outside this repository. Never commit feeds, extracts or caches.
+*.zst
+*.jsonl
+data/
+.cache/
+series.csv
+.idea/workspace.xml
+.idea/shelf/
+.DS_Store

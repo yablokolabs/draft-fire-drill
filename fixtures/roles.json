@@ -1,0 +1,12 @@
+{
+  "Rumble": ["top", "mid"], "Jayce": ["top", "mid"], "Gnar": ["top"], "K'Sante": ["top"], "Renekton": ["top"],
+  "Aatrox": ["top"], "Gragas": ["top", "jungle"], "Ambessa": ["top"], "Sion": ["top"], "Ornn": ["top"],
+  "Sejuani": ["jungle"], "Vi": ["jungle"], "Xin Zhao": ["jungle"], "Wukong": ["jungle", "top"], "Maokai": ["jungle", "support"],
+  "Nocturne": ["jungle"], "Lee Sin": ["jungle"], "Viego": ["jungle"],
+  "Taliyah": ["mid", "jungle"], "Azir": ["mid"], "Orianna": ["mid"], "Ahri": ["mid"], "Syndra": ["mid"],
+  "Yone": ["mid", "top"], "Akali": ["mid", "top"], "Galio": ["mid", "support"], "Aurora": ["mid", "top"],
+  "Kai'Sa": ["bot"], "Varus": ["bot"], "Xayah": ["bot"], "Ezreal": ["bot"], "Kalista": ["bot"], "Ashe": ["bot", "support"],
+  "Jhin": ["bot"], "Corki": ["bot", "mid"],
+  "Rakan": ["support"], "Nautilus": ["support"], "Rell": ["support"], "Alistar": ["support"], "Leona": ["support"],
+  "Braum": ["support"], "Renata Glasc": ["support"]
+}
