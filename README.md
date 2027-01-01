@@ -2,6 +2,12 @@
 
 Draft Fire Drill stress-tests League of Legends Fearless draft plans. It finds the one or two opponent moves that leave a plan with no legal five-role lineup, shows the opponent's own pick/ban record beside each threat, and offers the smallest change that keeps the plan executable. It does not pick champions or predict winners.
 
+## Architecture
+
+![Draft Fire Drill architecture: synthetic fixtures and optional local match-feed import supply the shared draft engine; the engine checks Fearless locks, simulates bounded opponent moves, classifies breaks, and re-tests repairs for the CLI or browser demo.](docs/img/architecture.png)
+
+[View the scalable SVG diagram](docs/img/architecture.svg). The public browser demo uses only synthetic fixtures. Authorized match feeds and caches stay local.
+
 ## How it works
 
 1. Champions picked in earlier games are removed for both teams (hard Fearless).
